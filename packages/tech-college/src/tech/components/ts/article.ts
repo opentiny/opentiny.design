@@ -246,7 +246,7 @@ export function articleMdData() {
           markId: '1', //与markdown文件同名
           title: 'Vue.js 应用实现监控可观测性最佳实践',
           content:
-            'TinyPro 是一套使用 Vue 编写的中后台管理后台框架，官网地址：https://www.opentiny.design/vue-pro/docs/start ，下面以 TinyPro 为例来接入如何实现 Vue 应用的可观测性。',
+            'TinyPro 是一套使用 Vue 编写的中后台管理后台框架，官网地址：https://opentiny.design/vue-pro ，下面以 TinyPro 为例来接入如何实现 Vue 应用的可观测性。',
           instruct: {
             write: '原创',
             declaration: '作者：',

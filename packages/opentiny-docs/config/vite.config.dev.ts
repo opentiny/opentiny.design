@@ -1,3 +1,4 @@
+import { resolve } from 'path';
 import { mergeConfig } from 'vite';
 import eslint from 'vite-plugin-eslint';
 import baseConfig from './vite.config.base';
@@ -9,6 +10,7 @@ export default mergeConfig(
       open: true,
       fs: {
         strict: true,
+        allow: [resolve(__dirname, '..'), resolve(__dirname, '../../home')],
       },
     },
     plugins: [
