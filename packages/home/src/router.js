@@ -42,6 +42,7 @@ export const rootRoutes = [
       },
       {
         path: 'tiny-pro',
+        alias: 'vue-pro',
         component: tinyProHome,
         name: 'tiny-pro',
         meta: { title: geneTitle('') }

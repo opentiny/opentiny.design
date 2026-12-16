@@ -223,7 +223,7 @@ const cardOptions = [
         title: 'Vue 技术栈企业级开发应用模板',
         desc: '基于 TinyVue 组件库企业级中后台前端/设计解决方案',
         link: 'https://opentiny.design/vue-pro',
-        icon: getIconAppUrl('tiny-pro')
+        icon: getIconAppUrl('vue-pro')
       },
       {
         brand: 'TinyCLI',
