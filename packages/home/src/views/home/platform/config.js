@@ -46,7 +46,7 @@ export const platformList = [
     title: 'TinyPro of Vue',
     desc: $t('platDemoDesc1'),
     mark: $t('platDemoMark1'),
-    docUrl: '/vue-pro/docs/start',
+    docUrl: 'https://docs.opentiny.design/tiny-pro/guide/start.html',
     logo: 'tiny-pro',
     mobileImg: 'pro.png',
     code: `import {

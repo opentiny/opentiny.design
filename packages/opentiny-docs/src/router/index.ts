@@ -2,7 +2,6 @@
 import { createRouter, createWebHistory } from 'vue-router';
 import NProgress from 'nprogress'; // progress bar
 import DefaultLayout from '@src/layout/layout.vue';
-import appVueRoutes from '@src/router/vue-pro';
 import appNgRoutes from '@src/router/ng-pro';
 import appCliRoutes from '@src/router/tiny-cli';
 import appThemeRoutes from '@src/router/theme';
@@ -14,11 +13,12 @@ const router = createRouter({
   routes: [
     {
       path: '/',
-      redirect: '/vue-pro/docs/start',
+      redirect: '/vue-pro',
     },
     {
       path: '/vue-pro',
-      redirect: '/vue-pro/docs/start',
+      name: 'vue-pro-home',
+      component: () => import('@src/views/vue-pro/home.vue'),
     },
     {
       path: '/ng-pro',
@@ -37,7 +37,6 @@ const router = createRouter({
       path: '/',
       component: DefaultLayout,
       children: [
-        ...appVueRoutes,
         ...appNgRoutes,
         ...appCliRoutes,
         ...appThemeRoutes,
@@ -46,7 +45,10 @@ const router = createRouter({
     // 未匹配到目标地址时，进行路由重定向
     {
       path: '/vue-pro/docs/:pathMatch(.*)*',
-      redirect: '/vue-pro/docs/start',
+      beforeEnter() {
+        window.location.replace('https://docs.opentiny.design/tiny-pro/guide/start.html');
+        return false;
+      },
     },
     {
       path: '/ng-pro/docs/:pathMatch(.*)*',

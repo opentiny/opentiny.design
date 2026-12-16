@@ -13,7 +13,7 @@ export default defineConfig({
       include: [/\.vue$/, /\.md$/],
     }),
     vueJsx(),
-    svgLoader({ svgoConfig: {} }),
+    svgLoader({ svgoConfig: {}, defaultImport: 'url' }),
     viteMockServe({
       logger: false, // 是否在控制台显示请求日志
       supportTs: false, // 打开后，可以读取 ts 文件模块。 请注意，打开后将无法监视.js 文件
@@ -45,6 +45,10 @@ export default defineConfig({
         replacement: resolve(__dirname, '../src'),
       },
       {
+        find: '@',
+        replacement: resolve(__dirname, '../../home/src'),
+      },
+      {
         find: 'assets',
         replacement: resolve(__dirname, '../src/assets'),
       },
@@ -57,7 +61,8 @@ export default defineConfig({
         replacement: 'vue/dist/vue.esm-bundler.js', // compile template
       },
     ],
-    extensions: ['.ts', '.js', '.md'],
+    extensions: ['.ts', '.js', '.vue', '.md'],
+    dedupe: ['vue'],
   },
   define: {
     'process.env': {},

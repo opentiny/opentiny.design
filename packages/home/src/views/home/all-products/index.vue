@@ -188,7 +188,8 @@ const sections = [
         title: 'TinyPro',
         desc: '基于 TinyVue 组件库企业级中后台前端/设计解决方案',
         icon: getIconAppUrl('vue-pro'),
-        docs: 'https://opentiny.design/vue-pro'
+        site: `${basePath}vue-pro`,
+        docs: 'https://docs.opentiny.design/tiny-pro/guide/start.html'
       },
       {
         title: 'TinyCLI',
