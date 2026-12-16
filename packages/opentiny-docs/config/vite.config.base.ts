@@ -60,6 +60,11 @@ export default defineConfig({
         find: 'vue',
         replacement: 'vue/dist/vue.esm-bundler.js', // compile template
       },
+      {
+        // home 源码被文档站直接引用时，从文档包自己的依赖解析
+        find: /^@opentiny\/vue$/,
+        replacement: resolve(__dirname, '../node_modules/@opentiny/vue/index.js'),
+      },
     ],
     extensions: ['.ts', '.js', '.vue', '.md'],
     dedupe: ['vue'],
